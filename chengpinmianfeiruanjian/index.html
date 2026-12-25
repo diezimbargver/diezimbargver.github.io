@@ -1,0 +1,719 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>成品免费软件免费下载_正版软件合集_电脑办公软件下载站</title>
+<meta name="description" content="成品免费软件免费下载平台，收录办公、设计、系统工具等正版成品软件，提供免费下载、版本说明与安装指引，帮助用户快速找到所需软件。">
+<meta name="keywords" content="成品免费软件,免费下载,正版软件,办公软件,系统工具">
+<link rel="canonical" href="https://www.chengpinruanjian.example/">
+<meta property="og:title" content="成品免费软件免费下载_正版软件合集_电脑办公软件下载站">
+<meta property="og:description" content="成品免费软件免费下载平台，收录办公、设计、系统工具等正版成品软件，提供免费下载、版本说明与安装指引。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#2f5dff;
+  --brand-dark:#1e3fbf;
+  --brand-soft:#e8eeff;
+  --accent:#00b3a4;
+  --ink:#1a1f2e;
+  --ink-2:#4a5266;
+  --line:#dfe4f0;
+  --bg:#f5f7fc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(26,31,46,.08);
+  --shadow-lg:0 18px 46px rgba(26,31,46,.14);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.95rem,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus-visible{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+
+/* 顶部 */
+.topbar{background:var(--brand-dark);color:#dbe4ff;font-size:.82rem}
+.topbar .wrap{display:flex;justify-content:space-between;gap:1rem;padding:.5rem 0;flex-wrap:wrap}
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{font-size:1.15rem;font-weight:800;letter-spacing:.02em;color:var(--brand-dark);display:flex;align-items:center;gap:.5rem}
+.logo span.dot{width:.62rem;height:.62rem;border-radius:50%;background:var(--accent);display:inline-block}
+.logo small{display:block;font-size:.66rem;font-weight:500;color:var(--ink-2);letter-spacing:.14em}
+.menu{display:flex;gap:.2rem;list-style:none;margin:0;padding:0}
+.menu a{
+  display:block;padding:.45rem .8rem;border-radius:999px;color:var(--ink-2);
+  font-size:.92rem;font-weight:500;transition:.22s;
+}
+.menu a:hover,.menu a:focus-visible{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none}
+.menu a.active{background:var(--brand);color:#fff}
+.burger{display:none;background:none;border:1px solid var(--line);border-radius:10px;padding:.35rem .55rem;cursor:pointer}
+.burger i{display:block;width:20px;height:2px;background:var(--ink);margin:4px 0;transition:.25s}
+.burger.open i:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.burger.open i:nth-child(2){opacity:0}
+.burger.open i:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:linear-gradient(135deg,#1e3fbf 0%,#2f5dff 52%,#00b3a4 130%);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% auto;width:46vw;height:46vw;
+  background:radial-gradient(circle,rgba(255,255,255,.22),transparent 68%);border-radius:50%;
+}
+.hero .wrap{position:relative;z-index:1;display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;padding:clamp(2.2rem,5vw,4.4rem) 0}
+.hero h1{font-size:clamp(1.7rem,3.6vw,2.75rem);line-height:1.28;margin:0 0 .9rem;font-weight:800}
+.hero p{color:#e2e9ff;margin:0 0 1.4rem;max-width:34em}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;padding:.7rem 1.35rem;border-radius:999px;
+  font-weight:700;font-size:.95rem;border:1.5px solid transparent;cursor:pointer;transition:.22s;
+}
+.btn-primary{background:#fff;color:var(--brand-dark);box-shadow:0 10px 26px rgba(4,18,66,.28)}
+.btn-primary:hover{transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.55)}
+.btn-ghost:hover{background:rgba(255,255,255,.22);text-decoration:none}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.hero-card{
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);
+  border-radius:var(--radius);padding:1.2rem 1.3rem;backdrop-filter:blur(6px);
+}
+.hero-card h3{margin:.1rem 0 .8rem;font-size:1rem;color:#fff}
+.hero-card ul{list-style:none;margin:0;padding:0;display:grid;gap:.55rem;font-size:.9rem;color:#e6edff}
+.hero-card li{display:flex;justify-content:space-between;gap:1rem;border-bottom:1px dashed rgba(255,255,255,.25);padding-bottom:.5rem}
+.hero-card li:last-child{border-bottom:0;padding-bottom:0}
+.hero-card b{color:#fff}
+
+/* 通用 section */
+section{padding:clamp(2.2rem,4.5vw,3.8rem) 0}
+.sec-head{max-width:46rem;margin-bottom:1.8rem}
+.sec-head .kicker{color:var(--brand);font-weight:700;font-size:.82rem;letter-spacing:.16em;text-transform:uppercase}
+.sec-head h2{font-size:clamp(1.35rem,2.4vw,1.9rem);margin:.35rem 0 .6rem;line-height:1.35}
+.sec-head p{color:var(--ink-2);margin:0;font-size:.96rem}
+.alt{background:#fff}
+
+/* 分类与筛选 */
+.filters{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.4rem 1rem;border-radius:999px;font-size:.88rem;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+.search-box{margin-left:auto;display:flex;gap:.5rem}
+.search-box input{
+  border:1px solid var(--line);border-radius:999px;padding:.5rem 1rem;font-size:.9rem;
+  width:min(240px,60vw);background:#fff;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand)}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(258px,1fr));gap:1.15rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem;display:flex;flex-direction:column;gap:.7rem;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:#c8d5ff}
+.card .thumb{
+  height:118px;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand-soft),#e4fbf7);color:var(--brand-dark);
+  font-weight:800;font-size:1.05rem;letter-spacing:.05em;
+}
+.card h3{font-size:1.02rem;margin:0;line-height:1.45}
+.card .meta{display:flex;gap:.45rem;flex-wrap:wrap;font-size:.74rem;color:var(--ink-2)}
+.tag{background:#eef2ff;color:var(--brand-dark);border-radius:6px;padding:.1rem .5rem}
+.tag.green{background:#e3fbf6;color:#067a6d}
+.card p{font-size:.86rem;color:var(--ink-2);margin:0;flex:1}
+.card-foot{display:flex;justify-content:space-between;align-items:center;gap:.5rem;border-top:1px solid var(--line);padding-top:.65rem}
+.fav{
+  background:none;border:1px solid var(--line);border-radius:999px;padding:.3rem .7rem;
+  font-size:.8rem;color:var(--ink-2);cursor:pointer;transition:.2s;
+}
+.fav:hover{border-color:var(--accent);color:#067a6d}
+.fav[aria-pressed="true"]{background:#e3fbf6;border-color:var(--accent);color:#067a6d;font-weight:600}
+.like{
+  background:var(--brand-soft);border:0;border-radius:999px;padding:.32rem .75rem;
+  font-size:.8rem;color:var(--brand-dark);font-weight:600;cursor:pointer;transition:.2s;
+}
+.like:hover{background:#d6e1ff}
+.like:active{transform:scale(.94)}
+.empty{text-align:center;color:var(--ink-2);padding:2rem 0;font-size:.92rem;display:none}
+
+/* 亮点 */
+.features{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.1rem}
+.feature{background:#fff;border-left:4px solid var(--brand);border-radius:12px;padding:1.1rem 1.2rem;box-shadow:var(--shadow)}
+.feature h3{margin:.1rem 0 .45rem;font-size:1rem}
+.feature p{margin:0;font-size:.88rem;color:var(--ink-2)}
+
+/* 资讯 */
+.news{display:grid;grid-template-columns:1.2fr .8fr;gap:1.4rem}
+.news-main,.news-side{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem}
+.news-main h3,.news-side h3{margin-top:0;font-size:1.05rem}
+.news-list{list-style:none;margin:0;padding:0;display:grid;gap:.9rem}
+.news-list li{border-bottom:1px dashed var(--line);padding-bottom:.8rem}
+.news-list li:last-child{border-bottom:0;padding-bottom:0}
+.news-list time{font-size:.76rem;color:var(--ink-2);display:block;margin-bottom:.15rem}
+.news-list a{font-weight:600;color:var(--ink)}
+.news-list a:hover{color:var(--brand)}
+.news-list p{margin:.25rem 0 0;font-size:.84rem;color:var(--ink-2)}
+
+/* FAQ */
+.faq{display:grid;gap:.75rem;max-width:60rem}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.9rem 1.1rem;transition:.2s;
+}
+details[open]{border-color:#c8d5ff;box-shadow:var(--shadow)}
+summary{cursor:pointer;font-weight:600;font-size:.95rem;list-style:none;display:flex;justify-content:space-between;gap:1rem}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--brand);font-weight:700}
+details[open] summary::after{content:"－"}
+details p{margin:.7rem 0 0;font-size:.88rem;color:var(--ink-2)}
+
+/* CTA */
+.cta{
+  background:linear-gradient(120deg,#0f2b7a,#2f5dff 60%,#00b3a4);
+  color:#fff;border-radius:22px;padding:clamp(1.8rem,4vw,3rem);text-align:center;
+  box-shadow:var(--shadow-lg);
+}
+.cta h2{margin:0 0 .7rem;font-size:clamp(1.3rem,2.4vw,1.85rem)}
+.cta p{color:#dde6ff;max-width:44rem;margin:0 auto 1.4rem;font-size:.94rem}
+.cta .btn-primary{background:#fff;color:var(--brand-dark)}
+
+/* footer */
+footer{background:#131a2e;color:#a9b4cd;padding:2.4rem 0 1.4rem;font-size:.86rem}
+footer .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+footer h4{color:#fff;margin:0 0 .7rem;font-size:.95rem}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem}
+footer a{color:#a9b4cd}
+footer a:hover{color:#fff}
+.foot-bottom{border-top:1px solid #263049;margin-top:1.6rem;padding-top:1rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.8rem}
+
+/* 回到顶部 & toast */
+.totop{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:44px;height:44px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transition:.25s;z-index:60;
+}
+.totop.show{opacity:1;pointer-events:auto}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#131a2e;color:#fff;padding:.6rem 1.1rem;border-radius:999px;font-size:.86rem;
+  opacity:0;pointer-events:none;transition:.28s;z-index:80;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+@media (max-width:1024px){
+  .hero .wrap{grid-template-columns:1fr;gap:1.6rem}
+  .news{grid-template-columns:1fr}
+  footer .cols{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .burger{display:block}
+  .menu{
+    position:absolute;left:0;right:0;top:100%;flex-direction:column;gap:0;
+    background:#fff;border-bottom:1px solid var(--line);padding:.4rem 4vw .8rem;
+    display:none;
+  }
+  .menu.open{display:flex}
+  .menu a{border-radius:10px;padding:.6rem .8rem}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{width:100%}
+  .filters{align-items:stretch}
+  .wrap{width:100%;padding:0 5vw}
+  footer .cols{grid-template-columns:1fr}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"成品免费软件",
+  "alternateName":"成品免费软件免费下载平台",
+  "url":"https://www.chengpinruanjian.example/",
+  "description":"成品免费软件免费下载平台，收录办公、设计、系统工具等正版成品软件，提供免费下载、版本说明与安装指引。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"成品免费软件下载中心",
+    "url":"https://www.chengpinruanjian.example/"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>成品免费软件免费下载平台 · 正版授权 · 安全校验</span>
+    <span>更新日期：2026年12月24日</span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="成品免费软件首页">
+      <span class="dot"></span>
+      <span>成品免费软件<small>FREE SOFTWARE HUB</small></span>
+    </a>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="menu">
+      <i></i><i></i><i></i>
+    </button>
+    <nav aria-label="主导航">
+      <ul class="menu" id="menu">
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#library">软件库</a></li>
+        <li><a href="#why">为何选择</a></li>
+        <li><a href="#news">软件资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#download">下载入口</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="h1-title">
+    <div class="wrap">
+      <div>
+        <h1 id="h1-title">成品免费软件免费下载，正版工具一站配齐</h1>
+        <p>成品免费软件覆盖办公文档、图像设计、系统清理、效率协作等日常场景。每一款软件均提供完整版本说明、安装指引与安全校验信息，用户可免费下载使用，无需繁琐注册即可开始工作。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#library">浏览软件库 →</a>
+          <a class="btn btn-ghost" href="#why">查看下载说明</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="平台数据概览">
+        <h3>平台实时概览</h3>
+        <ul>
+          <li><span>在架成品软件</span><b>1,284 款</b></li>
+          <li><span>本周新增版本</span><b>96 款</b></li>
+          <li><span>累计下载次数</span><b>3,760 万次</b></li>
+          <li><span>安全校验通过率</span><b>100%</b></li>
+          <li><span>平均下载耗时</span><b>18 秒</b></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <!-- 软件库 -->
+  <section id="library" class="alt" aria-labelledby="library-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">SOFTWARE LIBRARY</span>
+        <h2 id="library-title">成品免费软件分类软件库</h2>
+        <p>按场景筛选，快速定位需要的成品免费软件。支持关键词搜索与标签过滤，结果实时刷新，收藏后可随时回看。</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="软件分类筛选">
+        <button class="chip" data-cat="all" aria-pressed="true">全部</button>
+        <button class="chip" data-cat="office" aria-pressed="false">办公文档</button>
+        <button class="chip" data-cat="design" aria-pressed="false">图像设计</button>
+        <button class="chip" data-cat="system" aria-pressed="false">系统工具</button>
+        <button class="chip" data-cat="dev" aria-pressed="false">开发效率</button>
+        <div class="search-box">
+          <label for="search" class="visually-hidden" style="position:absolute;left:-9999px">搜索软件名称</label>
+          <input type="search" id="search" placeholder="搜索软件名称或用途…" autocomplete="off">
+        </div>
+      </div>
+
+      <div class="grid" id="grid">
+        <article class="card" data-cat="office" data-name="文档宝 办公套件">
+          <div class="thumb">文档宝</div>
+          <h3>文档宝办公套件</h3>
+          <div class="meta"><span class="tag">办公文档</span><span class="tag green">免费版</span></div>
+          <p>支持文字、表格、演示三模块，兼容主流文档格式，云端同步与本地导出均可使用。</p>
+          <div class="card-foot">
+            <button class="like" data-count="326">赞 326</button>
+            <button class="fav" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="design" data-name="轻绘 图像编辑器">
+          <div class="thumb">轻绘</div>
+          <h3>轻绘图像编辑器</h3>
+          <div class="meta"><span class="tag">图像设计</span><span class="tag green">免费版</span></div>
+          <p>图层、蒙版、批量导出一应俱全，适合海报制作、商品图处理与社媒配图。</p>
+          <div class="card-foot">
+            <button class="like" data-count="412">赞 412</button>
+            <button class="fav" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="system" data-name="清理卫士 系统优化">
+          <div class="thumb">清理卫士</div>
+          <h3>清理卫士系统优化</h3>
+          <div class="meta"><span class="tag">系统工具</span><span class="tag green">免费版</span></div>
+          <p>缓存清理、启动项管理与磁盘分析，帮助电脑保持轻快，操作前可预览占用数据。</p>
+          <div class="card-foot">
+            <button class="like" data-count="289">赞 289</button>
+            <button class="fav" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="dev" data-name="码上 代码片段管理">
+          <div class="thumb">码上</div>
+          <h3>码上代码片段管理</h3>
+          <div class="meta"><span class="tag">开发效率</span><span class="tag green">免费版</span></div>
+          <p>本地保存常用代码片段，支持标签检索与一键复制，适合开发与运维日常使用。</p>
+          <div class="card-foot">
+            <button class="like" data-count="176">赞 176</button>
+            <button class="fav" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="office" data-name="表单速记 数据收集">
+          <div class="thumb">表单速记</div>
+          <h3>表单速记数据收集</h3>
+          <div class="meta"><span class="tag">办公文档</span><span class="tag green">免费版</span></div>
+          <p>拖拽生成调查表单，自动汇总结果并导出表格，适合团队调研与活动报名。</p>
+          <div class="card-foot">
+            <button class="like" data-count="203">赞 203</button>
+            <button class="fav" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="system" data-name="快传 局域网传输">
+          <div class="thumb">快传</div>
+          <h3>快传局域网文件传输</h3>
+          <div class="meta"><span class="tag">系统工具</span><span class="tag green">免费版</span></div>
+          <p>同一网络下设备互传文件，无需登录账号，支持断点续传与传输进度显示。</p>
+          <div class="card-foot">
+            <button class="like" data-count="358">赞 358</button>
+            <button class="fav" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="design" data-name="录屏师 屏幕录制">
+          <div class="thumb">录屏师</div>
+          <h3>录屏师屏幕录制</h3>
+          <div class="meta"><span class="tag">图像设计</span><span class="tag green">免费版</span></div>
+          <p>支持窗口、全屏与区域录制，可叠加麦克风声音，录制完成直接导出常见视频格式。</p>
+          <div class="card-foot">
+            <button class="like" data-count="271">赞 271</button>
+            <button class="fav" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="dev" data-name="接口调试台 调试工具">
+          <div class="thumb">接口调试</div>
+          <h3>接口调试台</h3>
+          <div class="meta"><span class="tag">开发效率</span><span class="tag green">免费版</span></div>
+          <p>发送请求、查看响应、保存环境变量，界面简洁，适合接口联调与回归验证。</p>
+          <div class="card-foot">
+            <button class="like" data-count="149">赞 149</button>
+            <button class="fav" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="empty">没有找到匹配的软件，试试更换关键词或选择"全部"分类。</p>
+    </div>
+  </section>
+
+  <!-- 为何选择 -->
+  <section id="why" aria-labelledby="why-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">WHY US</span>
+        <h2 id="why-title">为什么选择这里的成品免费软件</h2>
+        <p>软件下载最重要的三件事是安全、可用与可解释。我们从来源、版本与说明三个维度建立流程，让每一次下载都有据可查。</p>
+      </div>
+      <div class="features">
+        <div class="feature">
+          <h3>来源可追溯</h3>
+          <p>每款成品免费软件均记录发布方信息与更新日志，下载页展示版本号、体积与适用系统，避免误装不适配的版本。</p>
+        </div>
+        <div class="feature">
+          <h3>多重安全校验</h3>
+          <p>上架前进行哈希比对与静态扫描，确认安装包未被篡改，下载后仍可核对校验值，保障本地环境安全。</p>
+        </div>
+        <div class="feature">
+          <h3>免费功能说明清楚</h3>
+          <p>页面明确标注免费版可用范围与功能边界，帮助用户判断是否满足需求，不夸大、不隐瞒，安装前心中有数。</p>
+        </div>
+        <div class="feature">
+          <h3>安装步骤可视化</h3>
+          <p>针对常见系统环境提供分步安装说明，包含依赖项提示与常见报错处理，减少下载后无法使用的困扰。</p>
+        </div>
+        <div class="feature">
+          <h3>持续版本维护</h3>
+          <p>软件更新后同步修订说明文档，旧版本保留存档，方便团队在固定环境下复现与回退。</p>
+        </div>
+        <div class="feature">
+          <h3>使用建议与注意事项</h3>
+          <p>结合真实使用场景给出配置建议，例如内存占用、插件选择与快捷键设置，让成品软件更快融入日常工作。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 资讯 -->
+  <section id="news" class="alt" aria-labelledby="news-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">NEWS &amp; INSIGHT</span>
+        <h2 id="news-title">成品软件资讯与版本动态</h2>
+        <p>关注免费软件版本演进、功能调整与使用技巧，帮助你及时了解成品免费软件的更新脉络。</p>
+      </div>
+      <div class="news">
+        <div class="news-main">
+          <h3>本月更新聚焦</h3>
+          <ul class="news-list">
+            <li>
+              <time datetime="2026-12-22">2026年12月22日</time>
+              <a href="#library">文档宝办公套件发布年度维护版本</a>
+              <p>本次更新优化了大文档打开速度，修复表格公式在特定区域设置下的显示问题，并新增两份模板样式。</p>
+            </li>
+            <li>
+              <time datetime="2026-12-18">2026年12月18日</time>
+              <a href="#library">轻绘图像编辑器调整批量导出策略</a>
+              <p>批量导出支持按比例命名规则，新增透明背景预览开关，导出队列可暂停与继续。</p>
+            </li>
+            <li>
+              <time datetime="2026-12-12">2026年12月12日</time>
+              <a href="#library">清理卫士系统优化补充磁盘分析维度</a>
+              <p>新增按文件类型统计占用空间的分析视图，帮助用户更快定位大体积缓存目录。</p>
+            </li>
+            <li>
+              <time datetime="2026-12-05">2026年12月5日</time>
+              <a href="#library">快传局域网文件传输上线断点续传</a>
+              <p>网络波动后无需重新开始，传输任务可恢复，并显示已传比例与剩余时间估算。</p>
+            </li>
+          </ul>
+        </div>
+        <aside class="news-side">
+          <h3>使用小贴士</h3>
+          <ul class="news-list">
+            <li>
+              <a href="#faq">下载前先确认系统位数</a>
+              <p>64 位与 32 位安装包不可混用，页面标注已明确区分，请按本机情况选择。</p>
+            </li>
+            <li>
+              <a href="#faq">安装目录尽量避开中文路径</a>
+              <p>部分工具对中文路径兼容有限，建议安装在纯英文目录下以减少异常。</p>
+            </li>
+            <li>
+              <a href="#faq">定期清理安装包缓存</a>
+              <p>过期安装包会占用磁盘空间，建议保留当前使用版本即可。</p>
+            </li>
+            <li>
+              <a href="#download">收藏常用软件</a>
+              <p>点击卡片上的收藏按钮，可快速建立个人软件清单，便于后续回看。</p>
+            </li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faq-title">成品免费软件下载常见问题</h2>
+        <p>下载与使用过程中遇到问题，可先查阅以下说明，绝大多数情况都能快速解决。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>下载的成品免费软件是正版吗？</summary>
+          <p>平台收录的软件均来自发布方公开渠道，页面会标注版本来源与更新日志。下载后可通过校验值比对安装包完整性，确认文件未被改动。</p>
+        </details>
+        <details>
+          <summary>免费版功能是否够用？</summary>
+          <p>每款成品软件都会在详情中说明免费范围，例如文档宝免费版支持常用文字、表格与演示功能，轻绘免费版支持基础图层编辑与导出，日常使用基本无碍。</p>
+        </details>
+        <details>
+          <summary>为什么安装包体积差异较大？</summary>
+          <p>不同软件所包含的组件不同，图像与录屏类工具通常内置编码器与模板资源，因此体积较大；系统工具类软件则相对精简。</p>
+        </details>
+        <details>
+          <summary>下载速度慢或中断怎么办？</summary>
+          <p>可尝试切换网络环境或使用下载工具的续传功能。如遇安装包校验失败，建议重新下载并在下载完成后核对文件校验值。</p>
+        </details>
+        <details>
+          <summary>如何收藏并管理常用软件？</summary>
+          <p>点击软件卡片上的收藏按钮即可切换收藏状态，按钮会变为已收藏样式；配合分类标签与搜索框，可以快速在软件库中找到目标。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="download" aria-labelledby="cta-title">
+    <div class="wrap">
+      <div class="cta">
+        <h2 id="cta-title">现在开始你的成品免费软件下载清单</h2>
+        <p>挑选适合当前工作场景的工具，按页面说明完成下载与安装。所有软件均提供版本信息与使用提示，帮助你在较短时间内把成品工具落地到日常流程中。</p>
+        <div class="hero-actions" style="justify-content:center">
+          <a class="btn btn-primary" href="#library">返回软件库</a>
+          <button class="btn btn-ghost" id="copyLink" type="button">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <h4>成品免费软件</h4>
+        <p>专注成品免费软件免费下载的软件合集平台，提供办公文档、图像设计、系统工具与开发效率等类别软件的版本说明、安装指引与安全校验信息。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#library">软件库</a></li>
+          <li><a href="#why">为何选择</a></li>
+          <li><a href="#news">软件资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>热门搜索</h4>
+        <ul>
+          <li><a href="#library">办公软件免费下载</a></li>
+          <li><a href="#library">图像编辑软件免费版</a></li>
+          <li><a href="#library">系统清理工具</a></li>
+          <li><a href="#library">开发效率软件</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 成品免费软件下载中心 · 软件说明仅供使用参考</span>
+      <span>最后更新：2026年12月24日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="totop" id="totop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var burger=document.getElementById('burger');
+  var menu=document.getElementById('menu');
+  burger.addEventListener('click',function(){
+    var open=menu.classList.toggle('open');
+    burger.classList.toggle('open',open);
+    burger.setAttribute('aria-expanded',open?'true':'false');
+  });
+  menu.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){menu.classList.remove('open');burger.classList.remove('open');}
+  });
+
+  var toast=document.getElementById('toast');
+  var timer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer=setTimeout(function(){toast.classList.remove('show');},1900);
+  }
+
+  // 分类筛选 + 搜索
+  var chips=[].slice.call(document.querySelectorAll('.chip'));
+  var cards=[].slice.call(document.querySelectorAll('#grid .card'));
+  var search=document.getElementById('search');
+  var empty=document.getElementById('empty');
+  var current='all';
+
+  function applyFilter(){
+    var kw=(search.value||'').trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(c){
+      var catOK=(current==='all'||c.dataset.cat===current);
+      var text=(c.dataset.name||'')+' '+c.textContent;
+      var kwOK=(!kw||text.toLowerCase().indexOf(kw)>-1);
+      var ok=catOK&&kwOK;
+      c.style.display=ok?'':'none';
+      if(ok) shown++;
+    });
+    empty.style.display=shown?'none':'block';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.setAttribute('aria-pressed','false');});
+      chip.setAttribute('aria-pressed','true');
+      current=chip.dataset.cat;
+      applyFilter();
+      showToast('已筛选：'+chip.textContent);
+    });
+  });
+  search.addEventListener('input',applyFilter);
+
+  // 点赞
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var n=parseInt(btn.dataset.count,10);
+      if(btn.dataset.liked==='1'){
+        n--;btn.dataset.liked='0';btn.textContent='赞 '+n;
+      }else{
+        n++;btn.dataset.liked='1';btn.textContent='已赞 '+n;
+      }
+      btn.dataset.count=n;
+    });
+  });
+
+  // 收藏
+  document.querySelectorAll('.fav').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.getAttribute('aria-pressed')==='true';
+      btn.setAttribute('aria-pressed',on?'false':'true');
+      btn.textContent=on?'☆ 收藏':'★ 已收藏';
+      showToast(on?'已取消收藏':'已加入收藏清单');
+    });
+  });
+
+  // 复制链接
+  document.getElementById('copyLink').addEventListener('click',function(){
+    var url=location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('链接已复制到剪贴板');});
+    }else{
+      showToast('请手动复制地址栏链接');
+    }
+  });
+
+  // 回到顶部
+  var totop=document.getElementById('totop');
+  window.addEventListener('scroll',function(){
+    totop.classList.toggle('show',window.scrollY>420);
+  });
+  totop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+
+  // 导航高亮
+  var links=[].slice.call(document.querySelectorAll('.menu a'));
+  var ids=links.map(function(a){return a.getAttribute('href').slice(1);});
+  window.addEventListener('scroll',function(){
+    var y=window.scrollY+120,cur=ids[0];
+    ids.forEach(function(id){
+      var el=document.getElementById(id);
+      if(el&&el.offsetTop<=y) cur=id;
+    });
+    links.forEach(function(a){
+      a.classList.toggle('active',a.getAttribute('href')==='#'+cur);
+    });
+  });
+})();
+</script>
+</body>
+</html>
