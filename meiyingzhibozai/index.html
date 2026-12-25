@@ -1,0 +1,699 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>魅影直播在线直播_高清互动直播平台_魅影直播观看入口</title>
+<meta name="description" content="魅影直播在线直播是专注高清流畅观看的互动直播平台，提供魅影直播在线直播入口、热门直播间推荐、清晰度与网络优化指南，随时随地畅享高清互动直播体验。">
+<meta name="keywords" content="魅影直播在线直播,魅影直播,在线直播,高清直播,互动直播">
+<meta name="theme-color" content="#1b2a5b">
+<link rel="canonical" href="https://www.meiyinglive.example/">
+<style>
+:root{
+  --brand:#2f4bd8;
+  --brand-dark:#1b2a5b;
+  --brand-soft:#e9edff;
+  --accent:#ff7a59;
+  --ink:#1a1f36;
+  --ink-2:#4a5273;
+  --line:#dde2f2;
+  --bg:#f5f7ff;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(27,42,91,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover,a:focus{text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+.wrap{width:min(1160px,92vw);margin-inline:auto;}
+.skip{position:absolute;left:-9999px;}
+.skip:focus{left:1rem;top:1rem;background:#fff;padding:.6rem 1rem;border-radius:8px;z-index:99;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  padding:.85rem 0;
+}
+.logo{
+  font-size:1.15rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand-dark);display:flex;align-items:center;gap:.55rem;
+}
+.logo .dot{
+  width:.7rem;height:.7rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  box-shadow:0 0 0 4px var(--brand-soft);
+}
+.nav-toggle{
+  display:none;background:var(--brand-soft);border:1px solid var(--line);
+  color:var(--brand-dark);font-weight:600;border-radius:10px;
+  padding:.5rem .8rem;cursor:pointer;font-size:.95rem;
+}
+.nav-list{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;}
+.nav-list a{
+  display:block;padding:.45rem .8rem;border-radius:10px;
+  color:var(--ink-2);font-weight:600;font-size:.95rem;
+}
+.nav-list a:hover,.nav-list a:focus{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none;}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(140deg,#1b2a5b 0%,#2f4bd8 55%,#5a6ff0 100%);
+  color:#fff;padding:clamp(2.4rem,7vw,5rem) 0;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -30% auto;
+  width:52vw;height:52vw;border-radius:50%;
+  background:radial-gradient(circle,rgba(255,122,89,.35),transparent 65%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.5rem;align-items:center;position:relative;z-index:1;}
+.hero h1{font-size:clamp(1.7rem,4.2vw,2.7rem);line-height:1.3;margin:.2rem 0 .9rem;}
+.hero p{color:#e5e9ff;font-size:1.02rem;max-width:40em;}
+.badge{
+  display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);
+  padding:.25rem .8rem;border-radius:99px;font-size:.85rem;font-weight:600;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.5rem;}
+.btn{
+  display:inline-block;padding:.72rem 1.35rem;border-radius:12px;font-weight:700;
+  border:none;cursor:pointer;font-size:.98rem;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:var(--accent);color:#2a1206;box-shadow:0 8px 22px rgba(255,122,89,.35);}
+.btn-primary:hover{transform:translateY(-2px);text-decoration:none;}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.5);}
+.btn-ghost:hover{background:rgba(255,255,255,.22);text-decoration:none;}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.28);
+  border-radius:20px;padding:1.2rem;backdrop-filter:blur(6px);
+}
+.hero-card h2{font-size:1.02rem;margin:0 0 .7rem;color:#fff;}
+.stat-row{display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;text-align:center;}
+.stat{padding:.6rem .3rem;background:rgba(255,255,255,.12);border-radius:12px;}
+.stat b{display:block;font-size:1.2rem;color:#ffd9cd;}
+.stat span{font-size:.78rem;color:#dce2ff;}
+
+/* sections */
+section{padding:clamp(2.2rem,5vw,3.6rem) 0;}
+.section-head{max-width:44em;margin-bottom:1.6rem;}
+.section-head h2{font-size:clamp(1.3rem,2.6vw,1.75rem);margin:.3rem 0 .5rem;color:var(--brand-dark);}
+.section-head p{color:var(--ink-2);margin:0;}
+.eyebrow{font-size:.82rem;font-weight:700;letter-spacing:1.5px;color:var(--brand);text-transform:uppercase;}
+
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.15rem;box-shadow:var(--shadow);transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover{transform:translateY(-5px);border-color:#b9c4f5;box-shadow:0 16px 34px rgba(27,42,91,.16);}
+.card figure{margin:0 0 .8rem;border-radius:12px;overflow:hidden;}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+.card h3{margin:.1rem 0 .4rem;font-size:1.06rem;color:var(--brand-dark);}
+.card p{margin:0;font-size:.94rem;color:var(--ink-2);}
+.tags{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.8rem;}
+.tag{font-size:.76rem;background:var(--brand-soft);color:var(--brand-dark);padding:.18rem .6rem;border-radius:99px;font-weight:600;}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.2rem;}
+.chip{
+  background:#fff;border:1px solid var(--line);border-radius:99px;
+  padding:.42rem .95rem;font-size:.9rem;font-weight:600;color:var(--ink-2);cursor:pointer;
+  transition:background .18s ease,color .18s ease,border-color .18s ease;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark);}
+.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand);}
+.search-box{display:flex;gap:.5rem;flex:1 1 240px;min-width:200px;}
+.search-box input{
+  flex:1;padding:.5rem .9rem;border:1px solid var(--line);border-radius:10px;
+  font-size:.95rem;background:#fff;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px var(--brand-soft);}
+.empty-tip{text-align:center;color:var(--ink-2);padding:1.5rem;font-size:.95rem;}
+
+/* FAQ */
+.faq{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);}
+.faq-item + .faq-item{border-top:1px solid var(--line);}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1rem 1.2rem;font-size:1rem;font-weight:700;color:var(--brand-dark);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:var(--brand-soft);}
+.faq-q .sign{color:var(--accent);font-size:1.2rem;flex:none;}
+.faq-a{padding:0 1.2rem 1.1rem;color:var(--ink-2);font-size:.95rem;display:none;}
+.faq-item.open .faq-a{display:block;}
+
+/* interaction */
+.interact{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.4rem;background:#fff;border:1px solid var(--line);
+  border-radius:99px;padding:.45rem .95rem;font-size:.9rem;font-weight:600;color:var(--ink-2);cursor:pointer;
+  transition:all .18s ease;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-dark);}
+.icon-btn.active{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-dark);}
+
+/* stats strip */
+.strip{
+  background:var(--brand-dark);color:#fff;border-radius:var(--radius);
+  padding:1.6rem;display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;text-align:center;
+}
+.strip b{display:block;font-size:1.5rem;color:#ffd0c0;}
+.strip span{font-size:.85rem;color:#c9d2ff;}
+
+/* steps */
+.steps{counter-reset:s;display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;}
+.step{background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.1rem;position:relative;}
+.step::before{
+  counter-increment:s;content:counter(s);position:absolute;top:-.7rem;left:1rem;
+  width:1.8rem;height:1.8rem;border-radius:50%;background:var(--brand);color:#fff;
+  display:grid;place-items:center;font-size:.85rem;font-weight:800;
+}
+.step h3{margin:.9rem 0 .35rem;font-size:1rem;color:var(--brand-dark);}
+.step p{margin:0;font-size:.9rem;color:var(--ink-2);}
+
+/* footer */
+.site-footer{background:#141a33;color:#c5cdea;padding:2.6rem 0 1.4rem;margin-top:1rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .7rem;}
+.site-footer p,.site-footer li{font-size:.9rem;color:#a9b3d6;}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem;}
+.site-footer a{color:#c5cdea;}
+.site-footer a:hover{color:#fff;}
+.copy{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.85rem;color:#8d97bd;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;}
+
+/* toast & top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);
+  background:var(--brand-dark);color:#fff;padding:.7rem 1.2rem;border-radius:12px;
+  font-size:.92rem;opacity:0;pointer-events:none;transition:.28s ease;z-index:80;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.to-top{
+  position:fixed;right:1rem;bottom:1.2rem;width:2.8rem;height:2.8rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.1rem;cursor:pointer;z-index:70;
+  box-shadow:0 8px 22px rgba(47,75,216,.4);opacity:0;pointer-events:none;transition:.25s ease;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .steps{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .strip{grid-template-columns:repeat(2,1fr);}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block;}
+  .nav-list{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;gap:.2rem;background:#fff;border-bottom:1px solid var(--line);
+    padding:.6rem 4vw 1rem;box-shadow:var(--shadow);
+  }
+  .nav-list.open{display:flex;}
+  .grid-3,.grid-2{grid-template-columns:1fr;}
+  .steps{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  .stat-row{grid-template-columns:1fr 1fr 1fr;}
+  .site-header .header-inner{position:relative;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top"><span class="dot" aria-hidden="true"></span>魅影直播在线直播</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navList">☰ 导航</button>
+    <nav aria-label="主导航">
+      <ul class="nav-list" id="navList">
+        <li><a href="#top">首页</a></li>
+        <li><a href="#feature">平台亮点</a></li>
+        <li><a href="#rooms">热门直播间</a></li>
+        <li><a href="#guide">观看指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系与反馈</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge">2026 全新版本 · 高清稳定</span>
+        <h1>魅影直播在线直播：随时随地打开就能看的高清互动直播</h1>
+        <p>魅影直播在线直播致力于把清晰、流畅、低延迟的观看体验带到每一块屏幕上。无需繁琐安装，打开浏览器即可进入魅影直播在线直播间，与主播实时互动，和同好一起分享每一个精彩瞬间。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#rooms">浏览热门直播间</a>
+          <a class="btn btn-ghost" href="#guide">查看观看指南</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="平台数据概览">
+        <h2>平台实时概览</h2>
+        <div class="stat-row">
+          <div class="stat"><b>4K</b><span>画质上限</span></div>
+          <div class="stat"><b>秒级</b><span>开播延迟</span></div>
+          <div class="stat"><b>多端</b><span>同步观看</span></div>
+        </div>
+        <p style="margin:.9rem 0 0;font-size:.86rem;color:#dfe4ff;">魅影直播在线直播支持手机、平板与电脑浏览器直连，网络波动时自动切换清晰度，保证画面连续不卡顿。</p>
+      </aside>
+    </div>
+  </section>
+
+  <section id="feature">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Platform Highlights</span>
+        <h2>为什么选择魅影直播在线直播</h2>
+        <p>从接入速度到画面稳定，从弹幕互动到清晰度自适应，魅影直播在线直播在每一个环节都围绕“看得清、连得上、玩得开”来做优化。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <figure>
+            <img src="https://picsum.photos/seed/meiying-hd/640/400" alt="魅影直播在线直播高清画质播放界面示意图" loading="lazy">
+          </figure>
+          <h3>高清画质与自适应码率</h3>
+          <p>魅影直播在线直播提供标清到超清的多种清晰度选择，系统会根据当前带宽自动匹配码率，弱网环境下优先保证画面连贯。</p>
+          <div class="tags"><span class="tag">高清直播</span><span class="tag">自适应</span></div>
+        </article>
+        <article class="card">
+          <figure>
+            <img src="https://picsum.photos/seed/meiying-live/640/400" alt="魅影直播在线直播间实时互动弹幕场景示意图" loading="lazy">
+          </figure>
+          <h3>实时互动，弹幕不延迟</h3>
+          <p>进入魅影直播在线直播间后，弹幕、点赞与礼物反馈几乎即时呈现，直播间氛围热闹但不杂乱，关键消息清晰可见。</p>
+          <div class="tags"><span class="tag">互动直播</span><span class="tag">弹幕</span></div>
+        </article>
+        <article class="card">
+          <figure>
+            <img src="https://picsum.photos/seed/meiying-mobile/640/400" alt="手机端打开魅影直播在线直播页面的场景示意图" loading="lazy">
+          </figure>
+          <h3>多端无缝衔接观看</h3>
+          <p>手机、平板、电脑均可直接访问魅影直播在线直播，中途更换设备也能快速回到观看进度，省去重复查找的时间。</p>
+          <div class="tags"><span class="tag">多端同步</span><span class="tag">免安装</span></div>
+        </article>
+        <article class="card">
+          <figure>
+            <img src="https://picsum.photos/seed/meiying-network/640/400" alt="魅影直播在线直播网络加速节点与稳定性示意图" loading="lazy">
+          </figure>
+          <h3>多节点分发保障流畅</h3>
+          <p>魅影直播在线直播采用多线路分发，智能选择更优节点，高峰期同样保持播放稳定，减少等待与转圈的烦躁。</p>
+          <div class="tags"><span class="tag">稳定播放</span><span class="tag">多线路</span></div>
+        </article>
+        <article class="card">
+          <figure>
+            <img src="https://picsum.photos/seed/meiying-safe/640/400" alt="魅影直播在线直播账号安全与隐私保护示意图" loading="lazy">
+          </figure>
+          <h3>账号安全与内容治理</h3>
+          <p>魅影直播在线直播重视观看环境的健康有序，提供举报与反馈入口，及时处理不当内容，让互动更放心。</p>
+          <div class="tags"><span class="tag">内容治理</span><span class="tag">隐私保护</span></div>
+        </article>
+        <article class="card">
+          <figure>
+            <img src="https://picsum.photos/seed/meiying-light/640/400" alt="魅影直播在线直播轻量页面快速加载示意图" loading="lazy">
+          </figure>
+          <h3>轻量页面，打开更迅速</h3>
+          <p>魅影直播在线直播的页面经过体积与渲染优化，在移动网络下也能较快完成加载，减少无谓等待时间。</p>
+          <div class="tags"><span class="tag">轻量加载</span><span class="tag">流量友好</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="rooms">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Live Rooms</span>
+        <h2>魅影直播在线直播热门直播间</h2>
+        <p>按你的兴趣快速筛选正在直播的内容，点击卡片可以查看该直播间的简介与推荐理由。</p>
+      </div>
+
+      <div class="filter-bar">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="music" aria-pressed="false">音乐现场</button>
+        <button class="chip" data-filter="game" aria-pressed="false">游戏竞技</button>
+        <button class="chip" data-filter="talk" aria-pressed="false">聊天互动</button>
+        <button class="chip" data-filter="life" aria-pressed="false">生活方式</button>
+        <div class="search-box">
+          <input type="search" id="roomSearch" placeholder="搜索直播间名称或关键词" aria-label="搜索直播间">
+        </div>
+      </div>
+
+      <div class="grid-3" id="roomGrid">
+        <article class="card room" data-cat="music" data-key="夜色 吉他 弹唱 音乐现场">
+          <figure><img src="https://picsum.photos/seed/room1/640/400" alt="魅影直播在线直播间夜色吉他弹唱音乐现场封面" loading="lazy"></figure>
+          <h3>夜色吉他弹唱现场</h3>
+          <p>安静的夜晚，一把吉他几首老歌，适合戴上耳机慢慢听，弹幕里点歌体验尤为顺畅。</p>
+          <div class="tags"><span class="tag">音乐现场</span><span class="tag">正在直播</span></div>
+        </article>
+        <article class="card room" data-cat="game" data-key="竞技 排位 战术 游戏">
+          <figure><img src="https://picsum.photos/seed/room2/640/400" alt="魅影直播在线直播间竞技排位战术复盘封面" loading="lazy"></figure>
+          <h3>排位战术实时复盘</h3>
+          <p>边打边讲走位与节奏，赛后逐局复盘，新手也能跟上思路，弹幕提问会被及时回应。</p>
+          <div class="tags"><span class="tag">游戏竞技</span><span class="tag">教学向</span></div>
+        </article>
+        <article class="card room" data-cat="talk" data-key="深夜 聊天 互动 电台">
+          <figure><img src="https://picsum.photos/seed/room3/640/400" alt="魅影直播在线直播间深夜聊天互动电台封面" loading="lazy"></figure>
+          <h3>深夜互动电台</h3>
+          <p>以聊天为主线的轻松直播间，讲城市见闻、分享听歌清单，适合通勤与睡前收听。</p>
+          <div class="tags"><span class="tag">聊天互动</span><span class="tag">陪伴感</span></div>
+        </article>
+        <article class="card room" data-cat="life" data-key="咖啡 手作 生活 治愈">
+          <figure><img src="https://picsum.photos/seed/room4/640/400" alt="魅影直播在线直播间手冲咖啡与手作生活方式封面" loading="lazy"></figure>
+          <h3>手冲咖啡与手作时间</h3>
+          <p>从磨豆到注水，一步步演示家庭手冲要点，节奏舒缓，画面细节清晰可辨。</p>
+          <div class="tags"><span class="tag">生活方式</span><span class="tag">治愈系</span></div>
+        </article>
+        <article class="card room" data-cat="music" data-key="民谣 乐队 演出 现场">
+          <figure><img src="https://picsum.photos/seed/room5/640/400" alt="魅影直播在线直播间民谣乐队小型演出封面" loading="lazy"></figure>
+          <h3>民谣小场地现场</h3>
+          <p>小场地近距离拍摄，保留现场原声质感，适合喜欢民谣与轻摇滚的观众收藏。</p>
+          <div class="tags"><span class="tag">音乐现场</span><span class="tag">原声</span></div>
+        </article>
+        <article class="card room" data-cat="talk" data-key="读书 分享 知识 对谈">
+          <figure><img src="https://picsum.photos/seed/room6/640/400" alt="魅影直播在线直播间读书分享与知识对谈封面" loading="lazy"></figure>
+          <h3>读书分享与知识对谈</h3>
+          <p>每周固定主题，一起拆解一本书的章节结构与观点，评论区同步整理笔记要点。</p>
+          <div class="tags"><span class="tag">聊天互动</span><span class="tag">知识分享</span></div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip" hidden>没有找到匹配的直播间，试试换个关键词，或选择其他分类。</p>
+
+      <div style="margin-top:1.6rem" class="interact" aria-label="页面互动">
+        <button class="icon-btn" id="likeBtn" aria-pressed="false">👍 喜欢 <span id="likeCount">1286</span></button>
+        <button class="icon-btn" id="favBtn" aria-pressed="false">☆ 收藏本页</button>
+        <button class="icon-btn" id="copyBtn">🔗 复制链接</button>
+        <button class="icon-btn" id="shareBtn">📤 分享提示</button>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="strip">
+        <div><b>24 小时</b><span>持续在线直播</span></div>
+        <div><b>多清晰度</b><span>按网速自动匹配</span></div>
+        <div><b>低延迟</b><span>互动反馈及时</span></div>
+        <div><b>易操作</b><span>三步进入直播间</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Viewing Guide</span>
+        <h2>魅影直播在线直播观看指南</h2>
+        <p>第一次使用魅影直播在线直播？按下面四步操作，很快就能进入流畅的观看状态。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>打开魅影直播在线直播页面</h3>
+          <p>使用手机或电脑浏览器访问本站，页面会自动适配你的屏幕尺寸，无需额外下载。</p>
+        </article>
+        <article class="step">
+          <h3>选择感兴趣的直播间</h3>
+          <p>通过分类筛选或搜索框定位内容，进入魅影直播在线直播间后可查看简介与当前直播状态。</p>
+        </article>
+        <article class="step">
+          <h3>调整清晰度与音量</h3>
+          <p>根据网络情况手动切换清晰度，建议在公共网络下选择适中档位以节省流量。</p>
+        </article>
+        <article class="step">
+          <h3>参与互动或收藏</h3>
+          <p>发送弹幕参与讨论，喜欢的内容可以收藏，下次直接从收藏入口快速回到直播间。</p>
+        </article>
+      </div>
+
+      <div class="grid-2" style="margin-top:1.6rem">
+        <article class="card">
+          <h3>网络与设备建议</h3>
+          <p>观看魅影直播在线直播时，建议连接稳定 Wi-Fi；若使用移动网络，尽量选择信号较好的位置。浏览器请保持较新版本，以便获得更顺畅的播放与弹幕体验。长时间观看建议适当调低亮度与音量，注意用眼休息。</p>
+        </article>
+        <article class="card">
+          <h3>关于直播间秩序</h3>
+          <p>魅影直播在线直播倡导理性友好的互动氛围。请勿在弹幕中发布违规或攻击性内容，遇到不适内容可使用举报功能反馈。平台会对反馈进行核实处理，共同维护清爽的观看环境。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>魅影直播在线直播常见问题</h2>
+        <p>点击问题即可展开查看解答，若仍有疑问可通过页面底部的联系入口反馈。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">魅影直播在线直播需要下载客户端吗？<span class="sign">+</span></button>
+          <div class="faq-a">不需要。魅影直播在线直播支持浏览器直接观看，手机、平板与电脑均可访问，打开页面即可进入直播间，省去安装与更新步骤。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">观看时出现卡顿应该怎么处理？<span class="sign">+</span></button>
+          <div class="faq-a">可以先手动切换清晰度到较低档位，并确认网络连接是否稳定。若使用移动网络，尝试移动到信号更好的位置；电脑端可关闭占用带宽的后台程序后再刷新页面。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">魅影直播在线直播的清晰度有哪些选择？<span class="sign">+</span></button>
+          <div class="faq-a">通常提供标清、高清与超清多档选项，系统会依据当前带宽自动推荐合适档位，你也可以在播放器控制区手动调整。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何收藏常看的直播间？<span class="sign">+</span></button>
+          <div class="faq-a">在直播间页面使用收藏功能，或在页面互动区点击收藏按钮即可保存。收藏后可在收藏入口快速回到对应直播间，无需重复搜索。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">遇到不合适的内容如何反馈？<span class="sign">+</span></button>
+          <div class="faq-a">可以使用直播间内的举报入口，或通过页面底部的反馈渠道提交说明。平台会在核实后处理，持续优化魅影直播在线直播的观看环境。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Contact</span>
+        <h2>联系与反馈</h2>
+        <p>欢迎就魅影直播在线直播的使用体验提出建议，我们会认真阅读每一条反馈并持续改进。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <h3>使用建议</h3>
+          <p>功能改进、界面优化、播放器体验等建议，均可通过反馈邮箱提交，我们会在工作日逐一查看。</p>
+        </article>
+        <article class="card">
+          <h3>内容反馈</h3>
+          <p>如发现直播间内容存在争议或违规，请附上直播间名称与时间信息，便于更准确核实处理。</p>
+        </article>
+        <article class="card">
+          <h3>合作咨询</h3>
+          <p>主播与内容合作相关事宜，请提供简介与内容方向说明，我们将按流程回复对接安排。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>魅影直播在线直播</h3>
+        <p>专注高清稳定的互动直播观看体验，以页面轻量、清晰度自适应与实时互动为核心，为热爱直播的你提供便捷的在线入口。</p>
+      </div>
+      <div>
+        <h3>快速入口</h3>
+        <ul>
+          <li><a href="#top">首页</a></li>
+          <li><a href="#rooms">热门直播间</a></li>
+          <li><a href="#guide">观看指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>帮助与支持</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">联系与反馈</a></li>
+          <li><a href="#feature">平台亮点</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关键词导航</h3>
+        <ul>
+          <li><a href="#top">魅影直播在线直播</a></li>
+          <li><a href="#rooms">高清互动直播</a></li>
+          <li><a href="#guide">在线直播观看</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 魅影直播在线直播 · 保留所有权利</span>
+      <span>页面内容仅用于演示展示，观看请遵守相关规范</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"魅影直播在线直播",
+  "url":"https://www.meiyinglive.example/",
+  "description":"魅影直播在线直播是专注高清流畅观看的互动直播平台，提供在线直播间推荐与观看指南。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.meiyinglive.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script>
+(function(){
+  var toastEl=document.getElementById('toast'),toastTimer;
+  function toast(msg){
+    toastEl.textContent=msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toastEl.classList.remove('show');},2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle'),navList=document.getElementById('navList');
+  navToggle.addEventListener('click',function(){
+    var open=navList.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  navList.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      navList.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+  window.addEventListener('resize',function(){
+    if(window.innerWidth>768){navList.classList.remove('open');navToggle.setAttribute('aria-expanded','false');}
+  });
+
+  /* 分类筛选 + 搜索 */
+  var chips=Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var searchInput=document.getElementById('roomSearch');
+  var rooms=Array.prototype.slice.call(document.querySelectorAll('.room'));
+  var emptyTip=document.getElementById('emptyTip');
+  var currentFilter='all';
+
+  function applyFilter(){
+    var kw=(searchInput.value||'').trim().toLowerCase();
+    var visible=0;
+    rooms.forEach(function(r){
+      var catOk=currentFilter==='all'||r.dataset.cat===currentFilter;
+      var text=(r.dataset.key+' '+r.textContent).toLowerCase();
+      var kwOk=!kw||text.indexOf(kw)>-1;
+      var show=catOk&&kwOk;
+      r.hidden=!show;
+      if(show)visible++;
+    });
+    emptyTip.hidden=visible>0;
+  }
+  chips.forEach(function(c){
+    c.addEventListener('click',function(){
+      chips.forEach(function(x){x.setAttribute('aria-pressed','false');});
+      c.setAttribute('aria-pressed','true');
+      currentFilter=c.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+
+  /* 点赞 */
+  var likeBtn=document.getElementById('likeBtn'),likeCount=document.getElementById('likeCount');
+  var likes=1286,liked=false;
+  likeBtn.addEventListener('click',function(){
+    liked=!liked;
+    likes+=liked?1:-1;
+    likeCount.textContent=likes;
+    likeBtn.setAttribute('aria-pressed',liked?'true':'false');
+    likeBtn.classList.toggle('active',liked);
+    toast(liked?'已为魅影直播在线直播点赞':'已取消点赞');
+  });
+
+  /* 收藏 */
+  var favBtn=document.getElementById('favBtn'),fav=false;
+  favBtn.addEventListener('click',function(){
+    fav=!fav;
+    favBtn.setAttribute('aria-pressed',fav?'true':'false');
+    favBtn.classList.toggle('active',fav);
+    favBtn.textContent=fav?'★ 已收藏本页':'☆ 收藏本页';
+    toast(fav?'已收藏本页，方便下次查看':'已取消收藏');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click',function(){
+    var url=location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){toast('链接已复制到剪贴板');},function(){toast('复制失败，请手动复制地址栏链接');});
+    }else{
+      var ta=document.createElement('textarea');
+      ta.value=url;document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');toast('链接已复制到剪贴板');}catch(e){toast('复制失败，请手动复制地址栏链接');}
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    if(navigator.share){
+      navigator.share({title:'魅影直播在线直播',text:'魅影直播在线直播：随时随地高清互动观看',url:location.href})
+        .then(function(){toast('感谢分享魅影直播在线直播');},function(){toast('可复制链接后分享给好友');});
+    }else{
+      toast('可复制链接后分享给好友，一起观看魅影直播在线直播');
+    }
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q'),sign=item.querySelector('.sign');
+    q.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+      sign.textContent=open?'−':'+';
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
